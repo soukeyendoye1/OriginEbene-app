@@ -2,6 +2,10 @@
 
 Site e-commerce de produits d'Afrique : alimentation, mode, beauté et artisanat.
 Le site affiche pour l'instant une page d'attente.
+## Liens du projet
+- [Tableau Trello](https://trello.com/b/3nJBloqh/originebene-suivi-agile)
+- [Maquette Figma](https://www.figma.com/design/LjS4qR6Xm0ZEhxISYJMNIt)
+
 ## Technologies
 - HTML et CSS
 - Docker Compose
