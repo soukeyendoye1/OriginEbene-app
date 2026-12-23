@@ -5,3 +5,21 @@ services:
       - "8080:80"
     volumes:
       - ./public:/usr/share/nginx/html:ro
+
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    volumes:
+      - pg_originebene_data:/var/lib/postgresql/data
+    networks:
+      - originebene-net
+
+networks:
+  originebene-net:
+    internal: true
+
+volumes:
+  pg_originebene_data:
